@@ -7,12 +7,14 @@
   <meta name="description" content="FlightDeck Stays is your premium airport and city stay in Jaipur, located just 200 metres (2–3 minutes' walk) from Jaipur International Airport, Terminal 2. 24-hour reception, restaurant &amp; dining, and comfortable soundproof rooms.">
   <link rel="canonical" href="https://flightdeckstays.in/">
 
+  <link rel="icon" type="image/png" href="images/logo.png">
+
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://flightdeckstays.in/">
   <meta property="og:title" content="FlightDeck Stays | Your Premium Airport &amp; City Stay in Jaipur">
   <meta property="og:description" content="Just 200 metres from Jaipur International Airport, Terminal 2. Relax • Unwind • Belong.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200&q=80">
+  <meta property="og:image" content="https://flightdeckstays.in/images/lobby-hero.jpg">
 
   <!-- Structured Data (Hotel Schema — no fabricated star rating) -->
   <script type="application/ld+json">
@@ -56,10 +58,10 @@
       --bg-dark: #0F172A;
       --bg-dark-card: #1E293B;
 
-      --primary: #1D4ED8;
-      --primary-hover: #1E40AF;
-      --primary-light: #EFF6FF;
-      --accent: #0F766E;
+      --primary: #0B2246;
+      --primary-hover: #14366B;
+      --primary-light: #EEF3FA;
+      --accent: #B88A2E;
 
       --text-dark: #0F172A;
       --text-body: #334155;
@@ -218,24 +220,24 @@
       transform: translateY(-1px);
     }
 
-    /* Header / Navbar */
+    /* Header / Navbar (Light Ivory/White to match official Navy & Gold logo) */
     .site-header {
       position: fixed;
       top: 0;
       left: 0;
       right: 0;
       z-index: 1000;
-      background: rgba(15, 23, 42, 0.9);
+      background: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-      padding: 0.95rem 0;
-      transition: padding 0.2s ease, background-color 0.2s ease;
+      border-bottom: 1px solid var(--border);
+      padding: 0.6rem 0;
+      transition: padding 0.2s ease, box-shadow 0.2s ease;
     }
 
     .site-header.scrolled {
-      padding: 0.7rem 0;
-      background: rgba(15, 23, 42, 0.98);
+      padding: 0.45rem 0;
+      background: rgba(255, 255, 255, 0.99);
       box-shadow: var(--shadow-md);
     }
 
@@ -249,21 +251,19 @@
     .brand-logo {
       display: inline-flex;
       align-items: center;
-      gap: 0.5rem;
-      color: #FFFFFF;
+      gap: 0.55rem;
+      color: var(--primary);
       font-size: 1.2rem;
       font-weight: 800;
       letter-spacing: -0.015em;
       white-space: nowrap;
     }
 
-    .brand-logo span.city {
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: #94A3B8;
-      border-left: 1px solid #475569;
-      padding-left: 0.55rem;
-      margin-left: 0.15rem;
+    .brand-logo-img {
+      height: 50px;
+      width: auto;
+      display: block;
+      mix-blend-mode: multiply;
     }
 
     .nav-links {
@@ -274,14 +274,14 @@
     }
 
     .nav-link {
-      font-size: 0.88rem;
-      font-weight: 500;
-      color: #CBD5E1;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-body);
     }
 
     .nav-link:hover,
     .nav-link:focus-visible {
-      color: #FFFFFF;
+      color: var(--primary);
     }
 
     .header-action-wrap {
@@ -291,15 +291,15 @@
     }
 
     .header-cta {
-      padding: 0.55rem 1.15rem;
-      font-size: 0.84rem;
+      padding: 0.55rem 1.2rem;
+      font-size: 0.85rem;
     }
 
     .mobile-menu-btn {
       display: none;
       background: none;
       border: none;
-      color: #FFFFFF;
+      color: var(--primary);
       cursor: pointer;
       padding: 0.25rem;
     }
@@ -307,10 +307,10 @@
     /* Hero Section */
     .hero-section {
       position: relative;
-      background: linear-gradient(rgba(15, 23, 42, 0.76), rgba(15, 23, 42, 0.86)),
-                  url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+      background: linear-gradient(rgba(11, 34, 70, 0.74), rgba(15, 23, 42, 0.86)),
+                  url('images/lobby-hero.jpg') center/cover no-repeat;
       color: #FFFFFF;
-      padding: 8.5rem 0 5rem;
+      padding: 9rem 0 5rem;
       min-height: 82vh;
       display: flex;
       align-items: center;
@@ -656,6 +656,131 @@
     .rooms-cta-wrap {
       text-align: center;
       margin-top: 2.5rem;
+    }
+
+    /* Property Photo Gallery & Lightbox */
+    .gallery-section {
+      background-color: var(--bg-white);
+      border-top: 1px solid var(--border);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-top: 2.5rem;
+    }
+
+    .gallery-item {
+      position: relative;
+      border: none;
+      padding: 0;
+      background: var(--bg-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      cursor: pointer;
+      display: block;
+      width: 100%;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .gallery-item:hover img,
+    .gallery-item:focus-visible img {
+      transform: scale(1.05);
+    }
+
+    .gallery-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 0.65rem 0.85rem;
+      background: linear-gradient(transparent, rgba(15, 23, 42, 0.82));
+      color: #FFFFFF;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .lightbox-dialog {
+      border: none;
+      border-radius: var(--radius-md);
+      padding: 0;
+      background: transparent;
+      max-width: min(92vw, 960px);
+      max-height: 90vh;
+      margin: auto;
+      overflow: visible;
+    }
+
+    .lightbox-dialog::backdrop {
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(4px);
+    }
+
+    .lightbox-inner {
+      position: relative;
+      background: #0F172A;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .lightbox-inner img {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      background: #0F172A;
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1.25rem;
+      color: #F8FAFC;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .lightbox-close {
+      background: rgba(255, 255, 255, 0.14);
+      border: none;
+      color: #FFFFFF;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.25rem;
+      line-height: 1;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .footer-logo-wrap {
+      display: inline-block;
+      background: #FAFAF5;
+      padding: 0.55rem 0.9rem;
+      border-radius: var(--radius-sm);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-logo-wrap img {
+      height: 54px;
+      width: auto;
+      display: block;
     }
 
     /* Location & Connectivity */
@@ -1058,13 +1183,17 @@
         width: 78%;
         max-width: 300px;
         height: 100vh;
-        background: #0F172A;
+        background: #FFFFFF;
         flex-direction: column;
         justify-content: center;
         align-items: flex-start;
         padding: 3rem 2rem;
         transition: right 0.3s ease;
-        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+        box-shadow: -10px 0 30px rgba(15, 23, 42, 0.18);
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
       .nav-links.open {
@@ -1121,8 +1250,7 @@
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#home" class="brand-logo" aria-label="FlightDeck Stays Home">
-        FlightDeck Stays
-        <span class="city">Jaipur</span>
+        <img src="images/logo.png" alt="FlightDeck Stays" class="brand-logo-img">
       </a>
 
       <nav aria-label="Primary Navigation">
@@ -1131,6 +1259,7 @@
           <li><a href="#about" class="nav-link">About Us</a></li>
           <li><a href="#facilities" class="nav-link">Facilities</a></li>
           <li><a href="#rooms" class="nav-link">Rooms</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
           <li><a href="#location" class="nav-link">Location</a></li>
         </ul>
       </nav>
@@ -1275,8 +1404,8 @@
 
           <div class="about-image">
             <img
-              src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"
-              alt="FlightDeck Stays modern hotel exterior and reception lounge in Jaipur"
+              src="images/reception.jpg"
+              alt="FlightDeck Stays reception desk and modern lobby lounge in Jaipur"
               loading="lazy"
               decoding="async"
             >
@@ -1372,7 +1501,7 @@
           <article class="room-card">
             <div class="room-photo">
               <img
-                src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=900&q=80"
+                src="images/deluxe-room.jpg"
                 alt="Deluxe Room with Airport View, King Bed and Single Bed at FlightDeck Stays"
                 loading="lazy"
                 decoding="async"
@@ -1402,8 +1531,8 @@
           <article class="room-card">
             <div class="room-photo">
               <img
-                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"
-                alt="Standard Room with King Bed and work desk at FlightDeck Stays"
+                src="images/standard-room.jpg"
+                alt="Standard Room with King Bed, Smart TV and kettle at FlightDeck Stays"
                 loading="lazy"
                 decoding="async"
               >
@@ -1432,6 +1561,68 @@
         </div>
       </div>
     </section>
+
+    <!-- Property Photo Gallery -->
+    <section class="section-padding gallery-section" id="gallery">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Inside FlightDeck Stays</h2>
+          <p class="section-subtitle">Take a closer look at our reception, guest rooms, lounge spaces and modern bathrooms.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item" onclick="openLightbox('images/reception.jpg', '24-Hour Reception & Lobby')">
+            <img src="images/reception.jpg" alt="FlightDeck Stays 24-hour reception desk and lobby" loading="lazy" decoding="async">
+            <span class="gallery-caption">Reception Desk</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/lobby-lounge.jpg', 'Guest Lounge & Waiting Area')">
+            <img src="images/lobby-lounge.jpg" alt="Sunlit guest lounge and reception seating area" loading="lazy" decoding="async">
+            <span class="gallery-caption">Lobby Lounge</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/deluxe-room.jpg', 'Deluxe Room — King Bed + Single Bed')">
+            <img src="images/deluxe-room.jpg" alt="Deluxe Room with King bed and Single bed" loading="lazy" decoding="async">
+            <span class="gallery-caption">Deluxe Room</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/standard-room.jpg', 'Standard Room — Smart TV & Tea/Coffee Setup')">
+            <img src="images/standard-room.jpg" alt="Standard Room with Smart TV, tea/coffee kettle and wardrobe" loading="lazy" decoding="async">
+            <span class="gallery-caption">Standard Room</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/deluxe-room-2.jpg', 'Spacious Guest Room Layout')">
+            <img src="images/deluxe-room-2.jpg" alt="Alternate view of spacious guest room" loading="lazy" decoding="async">
+            <span class="gallery-caption">Guest Room View</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/bathroom.jpg', 'Modern Bathroom & Bath Amenities')">
+            <img src="images/bathroom.jpg" alt="Clean modern bathroom with basin and wall-mounted bath dispensers" loading="lazy" decoding="async">
+            <span class="gallery-caption">Modern Bathroom</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/elevator-lobby.jpg', 'Elevator & Floor Lobby')">
+            <img src="images/elevator-lobby.jpg" alt="Clean elevator and staircase floor lobby" loading="lazy" decoding="async">
+            <span class="gallery-caption">Elevator Lobby</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/reception-2.jpg', 'Reception & Main Entrance')">
+            <img src="images/reception-2.jpg" alt="Wide view of FlightDeck Stays reception and seating" loading="lazy" decoding="async">
+            <span class="gallery-caption">Main Lobby</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="photoLightbox" class="lightbox-dialog" aria-label="Photo preview">
+      <div class="lightbox-inner">
+        <img id="lightboxImg" src="" alt="">
+        <div class="lightbox-bar">
+          <span id="lightboxCaption"></span>
+          <button type="button" class="lightbox-close" onclick="closeLightbox()" aria-label="Close preview">&times;</button>
+        </div>
+      </div>
+    </dialog>
 
     <!-- Location & Connectivity -->
     <section class="section-padding location-section" id="location">
@@ -1696,7 +1887,9 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-about">
-          <a href="#home" class="brand-logo">FlightDeck Stays</a>
+          <a href="#home" class="footer-logo-wrap" aria-label="FlightDeck Stays Home">
+            <img src="images/logo.png" alt="FlightDeck Stays">
+          </a>
           <p class="footer-tagline">Relax &bull; Unwind &bull; Belong</p>
           <p class="descriptor">Your Premium Airport &amp; City Stay in Jaipur.</p>
         </div>
@@ -1764,6 +1957,28 @@
         navLinks.classList.remove('open');
         menuToggle.setAttribute('aria-expanded', 'false');
       });
+    });
+
+    // Photo Lightbox using native <dialog>
+    const photoLightbox = document.getElementById('photoLightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+
+    function openLightbox(src, caption) {
+      lightboxImg.src = src;
+      lightboxImg.alt = caption;
+      lightboxCaption.textContent = caption;
+      photoLightbox.showModal();
+    }
+
+    function closeLightbox() {
+      photoLightbox.close();
+    }
+
+    photoLightbox.addEventListener('click', (e) => {
+      if (e.target === photoLightbox) {
+        closeLightbox();
+      }
     });
 
     // Pre-select room category when clicking Enquire Now
