@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://flightdeckstays.in/">
   <meta property="og:title" content="FlightDeck Stays | Your Premium Airport &amp; City Stay in Jaipur">
   <meta property="og:description" content="Just 200 metres from Jaipur International Airport, Terminal 2. Relax • Unwind • Belong.">
-  <meta property="og:image" content="https://flightdeckstays.in/images/lobby-hero.jpg">
+  <meta property="og:image" content="https://flightdeckstays.in/images/hero-reception.jpg">
 
   <!-- Structured Data (Hotel Schema — no fabricated star rating) -->
   <script type="application/ld+json">
@@ -308,7 +308,7 @@
     .hero-section {
       position: relative;
       background: linear-gradient(rgba(11, 34, 70, 0.74), rgba(15, 23, 42, 0.86)),
-                  url('images/lobby-hero.jpg') center/cover no-repeat;
+                  url('images/hero-reception.jpg') center/cover no-repeat;
       color: #FFFFFF;
       padding: 9rem 0 5rem;
       min-height: 82vh;
@@ -486,8 +486,9 @@
 
     .about-image img {
       width: 100%;
-      height: 460px;
+      height: 520px;
       object-fit: cover;
+      object-position: center 20%;
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow-md);
     }
@@ -1404,8 +1405,8 @@
 
           <div class="about-image">
             <img
-              src="images/reception.jpg"
-              alt="FlightDeck Stays reception desk and modern lobby lounge in Jaipur"
+              src="images/hotel-exterior.jpg"
+              alt="Full front exterior view of FlightDeck Stays hotel at night in Jaipur"
               loading="lazy"
               decoding="async"
             >
@@ -1532,7 +1533,7 @@
             <div class="room-photo">
               <img
                 src="images/standard-room.jpg"
-                alt="Standard Room with King Bed, Smart TV and kettle at FlightDeck Stays"
+                alt="Standard Room with King Bed, tea/coffee kettle and modern interiors at FlightDeck Stays"
                 loading="lazy"
                 decoding="async"
               >
@@ -1571,44 +1572,64 @@
         </div>
 
         <div class="gallery-grid">
-          <button type="button" class="gallery-item" onclick="openLightbox('images/reception.jpg', '24-Hour Reception & Lobby')">
-            <img src="images/reception.jpg" alt="FlightDeck Stays 24-hour reception desk and lobby" loading="lazy" decoding="async">
-            <span class="gallery-caption">Reception Desk</span>
+          <button type="button" class="gallery-item" onclick="openLightbox('images/hotel-exterior.jpg', 'FlightDeck Stays — Front Exterior View')">
+            <img src="images/hotel-exterior.jpg" alt="Full front exterior view of FlightDeck Stays hotel" style="object-position: center 20%;" loading="lazy" decoding="async">
+            <span class="gallery-caption">Hotel Exterior</span>
           </button>
 
-          <button type="button" class="gallery-item" onclick="openLightbox('images/lobby-lounge.jpg', 'Guest Lounge & Waiting Area')">
-            <img src="images/lobby-lounge.jpg" alt="Sunlit guest lounge and reception seating area" loading="lazy" decoding="async">
-            <span class="gallery-caption">Lobby Lounge</span>
+          <button type="button" class="gallery-item" onclick="openLightbox('images/hero-reception.jpg', '24-Hour Reception & Welcome Area')">
+            <img src="images/hero-reception.jpg" alt="FlightDeck Stays 24-hour reception desk and welcome lounge" loading="lazy" decoding="async">
+            <span class="gallery-caption">Reception &amp; Welcome Area</span>
           </button>
 
-          <button type="button" class="gallery-item" onclick="openLightbox('images/deluxe-room.jpg', 'Deluxe Room — King Bed + Single Bed')">
-            <img src="images/deluxe-room.jpg" alt="Deluxe Room with King bed and Single bed" loading="lazy" decoding="async">
-            <span class="gallery-caption">Deluxe Room</span>
+          <button type="button" class="gallery-item" onclick="openLightbox('images/hotel-entrance.jpg', 'Main Glass Entrance')">
+            <img src="images/hotel-entrance.jpg" alt="FlightDeck Stays illuminated main glass entrance" loading="lazy" decoding="async">
+            <span class="gallery-caption">Main Entrance</span>
           </button>
 
-          <button type="button" class="gallery-item" onclick="openLightbox('images/standard-room.jpg', 'Standard Room — Smart TV & Tea/Coffee Setup')">
-            <img src="images/standard-room.jpg" alt="Standard Room with Smart TV, tea/coffee kettle and wardrobe" loading="lazy" decoding="async">
-            <span class="gallery-caption">Standard Room</span>
+          <button type="button" class="gallery-item" onclick="openLightbox('images/airport-night-view.jpg', 'Night View of Jaipur International Airport (200m Away)')">
+            <img src="images/airport-night-view.jpg" alt="Night view of Jaipur International Airport Terminal 2 from FlightDeck Stays" loading="lazy" decoding="async">
+            <span class="gallery-caption">Airport Night View</span>
           </button>
 
-          <button type="button" class="gallery-item" onclick="openLightbox('images/deluxe-room-2.jpg', 'Spacious Guest Room Layout')">
-            <img src="images/deluxe-room-2.jpg" alt="Alternate view of spacious guest room" loading="lazy" decoding="async">
-            <span class="gallery-caption">Guest Room View</span>
+          <button type="button" class="gallery-item" onclick="openLightbox('images/deluxe-room.jpg', 'Deluxe Room — Triple Occupancy (King + Single Bed)')">
+            <img src="images/deluxe-room.jpg" alt="Deluxe Room with King bed, Single bed and work desk" loading="lazy" decoding="async">
+            <span class="gallery-caption">Deluxe Room (Triple)</span>
           </button>
 
-          <button type="button" class="gallery-item" onclick="openLightbox('images/bathroom.jpg', 'Modern Bathroom & Bath Amenities')">
-            <img src="images/bathroom.jpg" alt="Clean modern bathroom with basin and wall-mounted bath dispensers" loading="lazy" decoding="async">
+          <button type="button" class="gallery-item" onclick="openLightbox('images/deluxe-room-alt.jpg', 'Deluxe Room — Smart TV & Work Desk')">
+            <img src="images/deluxe-room-alt.jpg" alt="Deluxe Room showing Smart TV, work desk and blackout drapes" loading="lazy" decoding="async">
+            <span class="gallery-caption">Deluxe Room View</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/standard-room.jpg', 'Standard Room — Double Occupancy (King Bed)')">
+            <img src="images/standard-room.jpg" alt="Standard Room with King bed and tea/coffee maker" loading="lazy" decoding="async">
+            <span class="gallery-caption">Standard Room (Double)</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/standard-room-alt.jpg', 'Standard Room — Full Interior View')">
+            <img src="images/standard-room-alt.jpg" alt="Full view of Standard Room with air conditioning and attached bathroom" loading="lazy" decoding="async">
+            <span class="gallery-caption">Standard Room View</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/bathroom.jpg', 'Modern Private Bathroom')">
+            <img src="images/bathroom.jpg" alt="Clean modern attached bathroom with geyser and bath amenities" loading="lazy" decoding="async">
             <span class="gallery-caption">Modern Bathroom</span>
           </button>
 
-          <button type="button" class="gallery-item" onclick="openLightbox('images/elevator-lobby.jpg', 'Elevator & Floor Lobby')">
-            <img src="images/elevator-lobby.jpg" alt="Clean elevator and staircase floor lobby" loading="lazy" decoding="async">
+          <button type="button" class="gallery-item" onclick="openLightbox('images/corridor.jpg', 'Well-Lit Hotel Corridor')">
+            <img src="images/corridor.jpg" alt="Clean, well-lit marble hotel corridor" loading="lazy" decoding="async">
+            <span class="gallery-caption">Hotel Corridor</span>
+          </button>
+
+          <button type="button" class="gallery-item" onclick="openLightbox('images/elevator.jpg', 'Elevator Lobby')">
+            <img src="images/elevator.jpg" alt="Modern elevator lobby with wooden lift doors" loading="lazy" decoding="async">
             <span class="gallery-caption">Elevator Lobby</span>
           </button>
 
-          <button type="button" class="gallery-item" onclick="openLightbox('images/reception-2.jpg', 'Reception & Main Entrance')">
-            <img src="images/reception-2.jpg" alt="Wide view of FlightDeck Stays reception and seating" loading="lazy" decoding="async">
-            <span class="gallery-caption">Main Lobby</span>
+          <button type="button" class="gallery-item" onclick="openLightbox('images/terrace-airport-view.jpg', 'Terrace Overlooking Jaipur Airport at Night')">
+            <img src="images/terrace-airport-view.jpg" alt="Hotel terrace with night view towards Jaipur International Airport" loading="lazy" decoding="async">
+            <span class="gallery-caption">Airport Terrace View</span>
           </button>
         </div>
       </div>
